@@ -1,6 +1,6 @@
 # Skavio USDC Payment Verification & Proof — Gemini CLI
 
-This extension connects Gemini CLI to the production Skavio Streamable HTTP MCP endpoint at `https://www.skavio.eu/mcp`. Discover the available tools and read the official documentation at https://www.skavio.eu/x402/docs/.
+This extension connects Gemini CLI to the production Skavio Streamable HTTP MCP endpoint at `https://www.skavio.eu/mcp`. Discover the available tools and read the official documentation at https://getskavio.com/x402/docs/.
 
 ## Financial and tool-use limits
 

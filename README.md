@@ -1,12 +1,12 @@
 # Skavio Payment Proof — Developer API & SDKs v1.0.0
 
-Official **noncustodial native USDC invoicing and payment notification** integration resources for [Skavio Payment Proof](https://www.skavio.eu/proof/).
+Official **noncustodial native USDC invoicing and payment notification** integration resources for [Skavio Payment Proof](https://getskavio.com/proof/).
 
-**Start without Stripe:** [Accept native USDC payments with your own wallet — step-by-step](guides/accept-usdc-without-stripe.md) · **Deutsch:** [USDC-Zahlungen ohne Stripe](guides/usdc-zahlungen-ohne-stripe.md). [Try the 7-day Payment Proof trial](https://www.skavio.eu/proof/?utm_source=github&utm_medium=readme&utm_campaign=usdc_merchant_launch_20261023).
+**Start without Stripe:** [Accept native USDC payments with your own wallet — step-by-step](guides/accept-usdc-without-stripe.md) · **Deutsch:** [USDC-Zahlungen ohne Stripe](guides/usdc-zahlungen-ohne-stripe.md). [Try the 7-day Payment Proof trial](https://getskavio.com/proof/?utm_source=github&utm_medium=readme&utm_campaign=usdc_merchant_launch_20261023).
 
-**Small one-off task?** Payment Proof also offers **one verification with downloadable blockchain PDF for 0.25 USDC**, without a monthly subscription. [See the live one-off checkout](https://www.skavio.eu/proof/?utm_source=github&utm_medium=readme&utm_campaign=proof_oneoff_025_oct26). A 7-day trial and recurring plans remain available.
+**Small one-off task?** Payment Proof also offers **one verification with downloadable blockchain PDF for 0.25 USDC**, without a monthly subscription. [See the live one-off checkout](https://getskavio.com/proof/?utm_source=github&utm_medium=readme&utm_campaign=proof_oneoff_025_oct26). A 7-day trial and recurring plans remain available.
 
-**Before registering:** [try the no-signup Payment Proof demo](https://www.skavio.eu/proof/demo?utm_source=github&utm_medium=readme&utm_campaign=usdc_nosignup_demo_oct26) — create a simulated link, see what verification looks like, no wallet or real USDC needed.
+**Before registering:** [try the no-signup Payment Proof demo](https://getskavio.com/proof/demo?utm_source=github&utm_medium=readme&utm_campaign=usdc_nosignup_demo_oct26) — create a simulated link, see what verification looks like, no wallet or real USDC needed.
 
 ## AI agents and MCP integrations
 
@@ -26,7 +26,7 @@ PayAPI now publishes three distinct live Skavio listings with independent histor
 - [JavaScript/TypeScript SDK](sdk/typescript/README.md) — Node 18+ ESM and TypeScript declarations; `npm install @skavio-llc/payment-proof@1.0.0`
 - [Postman collection](postman/Skavio-Payment-Proof-v1.postman_collection.json) and [placeholder environment](postman/Skavio-Payment-Proof-v1.postman_environment.json)
 - [HMAC and durable deduplication examples](examples)
-- [Live developer docs](https://www.skavio.eu/proof/developers)
+- [Live developer docs](https://getskavio.com/proof/developers)
 
 ### Authentication and API use
 Each merchant creates **Payment Proof-specific bearer keys** in their own Integrations dashboard. Keys from the separate Skavio Processing API are not interchangeable. Webhook signing secrets are shown only at registration or rotation. Never commit keys, wallet seed phrases or private credentials.
@@ -37,7 +37,7 @@ REST base URL: `https://www.skavio.eu/proof`. Mutating API calls require an `Ide
 Starter 9 native USDC / 30 days: 50 payment requests and 50 invoices, 1 API key and 1 webhook.
 Business 19 native USDC / 30 days: 200/200, 3 keys and 3 webhooks.
 Pro 29 native USDC / 30 days: unlimited monthly payment requests/invoices, 10 keys and 10 webhook destinations (API rate limits and reasonable fair use apply).
-Seven-day free trial: 12 requests / 12 invoices, 1 key and 1 webhook. Mail/schedules/wallet limits are detailed on the [pricing page](https://www.skavio.eu/pricing/).
+Seven-day free trial: 12 requests / 12 invoices, 1 key and 1 webhook. Mail/schedules/wallet limits are detailed on the [pricing page](https://getskavio.com/pricing/).
 
 ### Tests
 ```bash
@@ -57,7 +57,7 @@ Both SDKs are publicly available on the official registries: [PyPI skavio-paymen
 Skavio USDC Payment Verification — x402 API inspects native Circle USDC transfers, matches an exact recipient and decimal amount, and generates blockchain evidence PDFs. Use it for merchant payment reconciliation, accountant transaction review and agent workflows. PDF evidence is not a tax invoice or a guarantee of third-party authorization.
 
 - HTTP Verify: **0.02 native USDC**; Match: **0.03 USDC**; PDF: **0.05 USDC**. Payment settles separately on **Base** through x402 v2. Inspection supports Base, Polygon, Arbitrum, Optimism, Ethereum, Avalanche and finalized Solana.
-- [API quickstart, schemas, errors and client configurations](https://www.skavio.eu/x402/docs/) · [three-route discovery](https://www.skavio.eu/.well-known/x402) · [OpenAPI](https://www.skavio.eu/x402/openapi.json).
+- [API quickstart, schemas, errors and client configurations](https://getskavio.com/x402/docs/) · [three-route discovery](https://www.skavio.eu/.well-known/x402) · [OpenAPI](https://www.skavio.eu/x402/openapi.json).
 - [Skavio USDC Payment Verification & Proof MCP](https://registry.modelcontextprotocol.io/v0.1/servers/eu.skavio%2Fpaid-micro-apis/versions/1.1.2), version **1.1.2**. Stable registry namespace and tool IDs are unchanged. Connect using `https://www.skavio.eu/mcp` (Streamable HTTP).
 - MCP has four paid blockchain/domain tools (`verify_native_usdc`, `match_native_usdc_payment`, `usdc_transfer_evidence_pdf`, `domain_dns_tls_audit`), two free discovery tools, and twelve separate authenticated AgentTools processing/job/wallet relays. The DNS/TLS audit is 0.05 USDC and is not a vulnerability scan.
 - **A standard MCP client without a wallet x402 extension cannot automatically pay.** Discovery is free. Paid MCP retries preserve `params._meta["x402/payment"]`; HTTP retries use `PAYMENT-SIGNATURE`. Never send a private key or seed phrase. No custody or automatic spending is created by adding a server.
@@ -92,4 +92,10 @@ curl -i 'https://www.skavio.eu/x402/v1/usdc/verify?tx_hash=0x98809948204426c574b
 
 Expect HTTP 402 and decode `PAYMENT-REQUIRED`. Inspect the exact amount, Base USDC asset and recipient before authorizing an x402 wallet client; only then retry the same request. After an ambiguous response, inspect recovery state instead of blindly paying again.
 
-Separate [Skavio PDF, OCR & Document Processing MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.skavio-eu%2Fprocessing/versions/0.2.7), version **0.2.7**, uses company OAuth at `https://www.skavio.eu/processing/mcp` and shared prepaid credits. [Processing docs](https://www.skavio.eu/processing/docs/mcp/) explain company ownership and measured jobs. Optional AgentTools relays require the caller's own key and current backend availability; preserve the idempotency key, poll status, download results and verify SHA256. HTTP `/x402/v1/processing` stays disabled.
+Separate [Skavio PDF, OCR & Document Processing MCP](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.skavio-eu%2Fprocessing/versions/0.2.7), version **0.2.7**, uses company OAuth at `https://www.skavio.eu/processing/mcp` and shared prepaid credits. [Processing docs](https://getskavio.com/processing/docs/mcp/) explain company ownership and measured jobs. Optional AgentTools relays require the caller's own key and current backend availability; preserve the idempotency key, poll status, download results and verify SHA256. HTTP `/x402/v1/processing` stays disabled.
+
+## Skavio links
+
+- Website: [getskavio.com](https://getskavio.com/?utm_source=github&utm_medium=readme)
+- German-language document tools: [dokutakt.de](https://dokutakt.de/?utm_source=github&utm_medium=readme)
+- Articles: [DEV](https://dev.to/skavioeu) · [Medium](https://medium.com/@skavioeu)

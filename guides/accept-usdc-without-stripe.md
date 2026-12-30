@@ -2,9 +2,9 @@
 
 **Audience:** independent developers, freelancers, online sellers and small businesses whose customers want to pay in native Circle USDC.
 
-[Start the 7-day Payment Proof trial](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) · [See current prices](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide&utm_campaign=proof_oneoff_025_oct26#pricing) · [Developer API](https://www.skavio.eu/proof/developers?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023)
+[Start the 7-day Payment Proof trial](https://getskavio.com/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) · [See current prices](https://getskavio.com/proof/?utm_source=github&utm_medium=guide&utm_campaign=proof_oneoff_025_oct26#pricing) · [Developer API](https://getskavio.com/proof/developers?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023)
 
-**Not ready to create an account?** [Try the interactive, simulated payment demo](https://www.skavio.eu/proof/demo?utm_source=github&utm_medium=guide&utm_campaign=usdc_nosignup_demo_oct26). No registration, wallet connection or real funds required.
+**Not ready to create an account?** [Try the interactive, simulated payment demo](https://getskavio.com/proof/demo?utm_source=github&utm_medium=guide&utm_campaign=usdc_nosignup_demo_oct26). No registration, wallet connection or real funds required.
 
 ## The actual merchant workflow
 
@@ -16,7 +16,7 @@
 
 **The invoice and evidence PDF are not the same document.** You remain responsible for country-specific legal and tax requirements.
 
-**One-time verification:** **0.25 USDC** for a single on-chain verification with downloadable PDF evidence, **without a monthly subscription**. [Open the live Payment Proof checkout](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide&utm_campaign=proof_oneoff_025_oct26). This option is separate from the free trial and recurring merchant plans below.
+**One-time verification:** **0.25 USDC** for a single on-chain verification with downloadable PDF evidence, **without a monthly subscription**. [Open the live Payment Proof checkout](https://getskavio.com/proof/?utm_source=github&utm_medium=guide&utm_campaign=proof_oneoff_025_oct26). This option is separate from the free trial and recurring merchant plans below.
 
 ## Plans paid in native Circle USDC
 
@@ -27,7 +27,7 @@
 | Business | 19 USDC | 200 / 200 per period |
 | Pro | 29 USDC | No fixed monthly request/invoice limit, subject to other quotas and fair-use guards |
 
-Other limits apply to emails, wallets, API keys and schedules; see the [current product](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) for details. Manual wallet approval is required for subscription renewals; this is not an automatically debited subscription.
+Other limits apply to emails, wallets, API keys and schedules; see the [current product](https://getskavio.com/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) for details. Manual wallet approval is required for subscription renewals; this is not an automatically debited subscription.
 
 ## Using it in an existing application
 
@@ -35,6 +35,6 @@ The [developer quickstart](../docs/quickstart.md) walks through merchant-specifi
 
 Skavio does not claim that every country’s invoicing or crypto regulations are automatically satisfied. Independent real-business transaction acceptance and operational checks should be performed before relying on unattended settlement.
 
-**Get started:** [Open Payment Proof](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) or [ask about a limited USDC integration pilot](mailto:work@skavio.eu?subject=USDC%20business%20integration%20pilot).
+**Get started:** [Open Payment Proof](https://getskavio.com/proof/?utm_source=github&utm_medium=guide&utm_campaign=usdc_merchant_launch_20261023) or [ask about a limited USDC integration pilot](mailto:work@skavio.eu?subject=USDC%20business%20integration%20pilot).
 
 Skavio LLC — October 2026.
