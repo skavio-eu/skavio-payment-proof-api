@@ -2,9 +2,9 @@
 
 **Für:** Selbstständige, kleine Unternehmen und Web3-Dienstleister, die **native Circle USDC** akzeptieren möchten.
 
-[7 Tage kostenlos testen](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023) · [Aktuelle Preise](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=proof_oneoff_025_oct26#pricing) · [Entwickler-API](https://www.skavio.eu/proof/developers?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023)
+[7 Tage kostenlos testen](https://getskavio.com/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023) · [Aktuelle Preise](https://getskavio.com/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=proof_oneoff_025_oct26#pricing) · [Entwickler-API](https://getskavio.com/proof/developers?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023)
 
-**Ohne Registrierung ausprobieren:** [Interaktive Simulation einer USDC-Zahlung](https://www.skavio.eu/proof/demo?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_nosignup_demo_oct26) — ohne Wallet, ohne echtes Geld.
+**Ohne Registrierung ausprobieren:** [Interaktive Simulation einer USDC-Zahlung](https://getskavio.com/proof/demo?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_nosignup_demo_oct26) — ohne Wallet, ohne echtes Geld.
 
 ## So funktioniert es
 
@@ -16,7 +16,7 @@
 
 **Wichtig:** Ein Blockchain-Zahlungsnachweis ist nicht automatisch eine steuerlich gültige Rechnung. Steuer- und Rechtsfragen hängen vom Land und Geschäft ab.
 
-**Einmalige Verifizierung:** **0,25 USDC** für einen einzelnen Blockchain-Zahlungsnachweis inklusive PDF, **ohne Monatsabo**. [Zum aktuellen Payment-Proof-Kaufdialog](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=proof_oneoff_025_oct26). Daneben gibt es die kostenlose Testphase und die folgenden Tarife für die regelmäßige Nutzung.
+**Einmalige Verifizierung:** **0,25 USDC** für einen einzelnen Blockchain-Zahlungsnachweis inklusive PDF, **ohne Monatsabo**. [Zum aktuellen Payment-Proof-Kaufdialog](https://getskavio.com/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=proof_oneoff_025_oct26). Daneben gibt es die kostenlose Testphase und die folgenden Tarife für die regelmäßige Nutzung.
 
 ## Tarife in USDC
 
@@ -31,6 +31,6 @@ Für E-Mails, Wallets, API-Zugänge und wiederkehrende Abläufe gelten weitere K
 
 Eine bestehende Anwendung kann die [REST-API, Webhooks und SDKs](../docs/quickstart.md) verwenden. Prüfen Sie vor Versand der Ware oder Dienstleistung immer den endgültigen Zahlungsstatus.
 
-**Nächster Schritt:** [Skavio Payment Proof öffnen](https://www.skavio.eu/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023) oder [eine kleine Integration anfragen](mailto:work@skavio.eu?subject=USDC%20Integration).
+**Nächster Schritt:** [Skavio Payment Proof öffnen](https://getskavio.com/proof/?utm_source=github&utm_medium=guide-de&utm_campaign=usdc_merchant_launch_20261023) oder [eine kleine Integration anfragen](mailto:work@skavio.eu?subject=USDC%20Integration).
 
 Skavio LLC – Oktober 2026.
